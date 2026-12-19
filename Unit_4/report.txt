@@ -1,0 +1,5 @@
+Lines: 24
+Words: 144
+Chars: 1039
+Severity: {'ERROR': 7, 'WARNING': 8, 'INFO': 9}
+Top 5 words: [('task', 24), ('completed', 24), ('5', 6), ('1', 5), ('2', 5)]
